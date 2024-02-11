@@ -9,5 +9,6 @@
 ### Generating
 > Consult the team and come up with a solution that will work with the existing code and the in-progress code. This will ensure that the process of implementing the solutions goes as smoothly as possible since we are all on the same page with and/or contributed to the solutions.
 ### Analyzing Performance
+> 
 
 ## Alternative Solutions
