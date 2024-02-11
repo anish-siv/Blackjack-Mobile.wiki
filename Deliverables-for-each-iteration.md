@@ -10,7 +10,7 @@
 ### Presentation Made for Game
 
 # Iteration 2: 
-> Final product with full functionality, bug fixes, and user documentation.
+### Final product with full functionality, bug fixes, and user documentation.
 ### Complete Game Development:
 > Finalize GUI integrating all icons and graphical assets.
 > Implement all game features, including advanced actions and dealer logic.
