@@ -1,4 +1,5 @@
 # Iteration 1:
+### Planning and Requirements:  
 > Design documents, including UML diagrams and initial project plan.
 ### Game Rules and Assets: 
 > Document Blackjack rules to be implemented and design initial game icons and assets
