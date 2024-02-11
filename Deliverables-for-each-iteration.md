@@ -7,7 +7,7 @@
 > Develop a working prototype based on game requirements. 
 ### Testing: 
 > Conduct testing in the case of edge cases
-> Presentation Made for Game
+### Presentation Made for Game
 
 # Iteration 2: 
 > Final product with full functionality, bug fixes, and user documentation.
@@ -16,5 +16,5 @@
 > Implement all game features, including advanced actions and dealer logic.
 ### Comprehensive Testing:
 > Perform extensive testing, including GUI functionality, game mechanics, and user acceptance testing.
-Final Presentation is completed 
+### Final Presentation is completed 
 
