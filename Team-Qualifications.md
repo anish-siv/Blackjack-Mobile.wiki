@@ -10,4 +10,5 @@ Ibrahim Abdel Rahman has a lot of prior experience working with Java with a team
 ### Anish Sivakumar
 Anish Sivakumar is experienced in programming languages such as Java, C++, and Python. He has recently taken coursework such as Discrete Mathematics, Linear Algebra, and Data Structures which has helped him further his programming skills. He likes to make personal projects on the side with his Raspberry Pi and on Eclipse. He plans to get a software engineering job after graduating from college with his BS in Computer Science.
 
-
+### Eli Meredith
+Eli Meredith has experience with multiple programming languages such as Java, C++, and Python. His course history includes Computer Architecture, CS I, II, and III, and Discrete Mathematics I and II. In his free time, Eli experiments with Raspberry Pi. He is focused primarily on lower level programming with assembly languages but is comfortable working with higher level computing and OOP. His goal is to major in Computer Science and work maintaining legacy code.
