@@ -39,20 +39,21 @@ Duration: 3/4 - 4/14 (~6 weeks)
 ##### Week 2 - Implementation (3/11 - 3/18):
 - [ ] Implement Advanced Player Actions - Belal and Eli
 - [ ] Implement Ruleset Updates - Anish and Ibrahim
-- [ ] Implement Additional GUI - Sid
+- [ ] Acquire Final GUI Assets - Sid
 
 ##### Week 3 - (3/18 - 3/25):
 - [ ] Update Betting Documentation - Ibrahim and Belal
 - [ ] Optimization Testing - Anish and Eli
-- [ ] Acquire Additional GUI Assets (Sound) - Sid
+- [ ] Implement Additional GUI - Sid
 
 ##### Week 4 - Finishing Touches (3/25 - 4/1):
 - [ ] Implement Betting/Payout Updates - Ibrahim and Belal
 - [ ] Playtesting and Refinement - Anish and Eli
-- [ ] Additional GUI Polish - Sid
+- [ ] Acquire Additional GUI Assets (Sound) - Sid
 
 ##### Week 5 - Testing/Debugging (4/1 - 4/8):
-- [ ] I
+- [ ] Edge Case Testing - Belal, Ibrahim, and Eli
+- [ ] Additional GUI Polish - Sid and Anish
 
 ##### Week 6 - Presentation (4/8 - 4/14):
 - [ ] Demo Presentation Planning - Whole Team
