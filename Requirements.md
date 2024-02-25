@@ -8,3 +8,6 @@
 | NFR | Description | Clarification | Operationalization |
 | ----- | --- | --- | --- |
 | NFR1. | Blackjack Mobile shall
+
+### Constraints:
+* C1. Blackjack Mobile shall
