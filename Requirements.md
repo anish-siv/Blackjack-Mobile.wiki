@@ -17,3 +17,7 @@
 * C1. Blackjack Mobile shall follow the ruleset of the standard Blackjack game found in most casinos.
 * C2. Blackjack Mobile shall be developed within the Greenfoot framework.
 * C3. Blackjack Mobile shall be created using the Java programming language.
+* C4. Blackjack Mobile shall be developed within a week.
+* C5. Blackjack Mobile must follow object-oriented principles, including encapsulation, inheritance, polymorphism, and abstraction.
+* C6. Blackjack Mobile must be developed using proper object-oriented analysis and design (OOAD) techniques, including identifying classes, relationships, and behaviors.
+* C7. Blackjack Mobile must be developed by a team of five developers new to Greenfoot and object-oriented analysis and design techniques and will learn them during the process.
