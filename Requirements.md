@@ -6,8 +6,8 @@
 | FR3. | Blackjack Mobile shall allow the player to access the pause menu at any time to access the tutorial and return to the main menu. | 10 |
 | FR4. | Blackjack Mobile shall present the player with possible actions only when they are available to be performed and it is their turn. | 4 |
 | FR5. | Blackjack Mobile shall present the player with basic actions in larger font size than advanced actions. | 6 |
-| FR6. | The Blackjack game must determine the compensation once the round is completed | 9  |
-| FR7. | The Blackjack game must offer a user interface that displays the current hand, total points, and available actions for the player. | 3 |
+| FR6. | The Blackjack game shall determine the compensation once the round is completed | 9  |
+| FR7. | The Blackjack game shall offer a user interface that displays the current hand, total points, and available actions for the player. | 3 |
 | FR8. | Blackjack Mobile shall enforce the rules that limit player actions based on hand values (e.g., no hitting on a hand with a value over 21). | 5 |
 | FR9. | Blackjack Mobile shall allow the player to place bets before the hand is dealt, and adjust payouts for wins (including Blackjack), losses, and ties accordingly. | 8 |
 | FR10. | Blackjack Mobile shall support the ability to play multiple rounds with a persistent bankroll that carries over between rounds.  | 7 |
