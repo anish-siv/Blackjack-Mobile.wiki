@@ -2,7 +2,10 @@
 
 Nouns:
 
-- 
+- Deck
+- Card
+- Player
+- Turn
 
 Adjectives:
 
