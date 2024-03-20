@@ -56,7 +56,7 @@
 | ------------------------------------------------------------------------------------------ |
 
 ## Usecase Diagram
-![Usecase Diagram](https://github.com/UTDClassroomOrg/assignment1-cse3354-s24-belalE/blob/80619665de7d36195c9c0a05ccfe108351a8549d/UsecaseDiagram.png)
+![](https://github.com/UTDClassroomOrg/courseproject-cse3354-s24-cse3354-s24_group04/blob/main/UsecaseDigram.png?raw=true)
 
 ## Requirement usecase traceability matrix table
 
