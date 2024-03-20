@@ -11,7 +11,7 @@
 | TUCBW: The player evaluates their hand and decides whether to hit, stand, double down, or split.            |
 | TUCEW: The player can see his winnings or losses. |
 
-| UC2. Player pauses game                      |
+| UC3. Player pauses game                      |
 | -------------------------------------------- |
 | TUCBW: The player clicks on the pause button |
 | TUCEW: The play closes the pause menu        |
@@ -50,16 +50,16 @@
 
 | Functional Requirement | Usecase |
 | ---------------------- | ------- |
-| FR1                    | UC     |
-| FR2                    | UC     |
-| FR3                    | UC     |
-| FR4                    | UC     |
-| FR5                    | UC     |
-| FR6                    | UC    |
-| FR7                    | UC     |
-| FR8                    | UC     |
-| FR9                    | UC     |
-| FR10                    | UC     |
+| FR1                    | UC1     |
+| FR2                    | UC2     |
+| FR3                    | UC3    |
+| FR4                    | UC2     |
+| FR5                    | UC2     |
+| FR6                    | UC2    |
+| FR7                    | UC2     |
+| FR8                    | UC2     |
+| FR9                    | UC1     |
+| FR10                    | UC1     |
 
 
 ***
