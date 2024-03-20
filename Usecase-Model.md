@@ -1,8 +1,14 @@
 ## Abstract and Highlevel Usecases
 
-| UC1. Player makes a move                          |
+
+| UC1. Player makes a bet                          |
 | ------------------------------------------------- |
-| TUCBW: The player selects a bet amount            |
+| TUCBW: The player selects the desired bet amount and confirms the bet.            |
+| TUCEW: The game deals the initial cards to the player and the dealer. |
+
+| UC2. Player makes a move                          |
+| ------------------------------------------------- |
+| TUCBW: The player evaluates their hand and decides whether to hit, stand, double down, or split.            |
 | TUCEW: The player can see his winnings or losses. |
 
 | UC2. Player pauses game                      |
@@ -25,37 +31,6 @@
 | Postconditions: The HUD is updated to reflect any settings changes, and the round resumes. |
 | ------------------------------------------------------------------------------------------ |
 
-## Usecase Diagram
-![Usecase Diagram](https://github.com/UTDClassroomOrg/assignment1-cse3354-s24-belalE/blob/80619665de7d36195c9c0a05ccfe108351a8549d/UsecaseDiagram.png)
-
-## Requirement usecase traceability matrix table
-
-| Functional Requirement | Usecase |
-| ---------------------- | ------- |
-| FR1                    | UC 1    |
-| FR2                    | UC 1    |
-| FR3                    | UC 1    |
-| FR4                    | UC 2    |
-| FR5                    | UC 2    |
-
-
-***
-
-# Anish's Usecase Model
-
-## Abstract and High-level Usecases
-
-**UC1: Place Bet**
-   - **High-level Use Case:** This use case involves the player placing a bet before starting a round of Blackjack.
-   - **TUCBW:** The player selects the desired bet amount and confirms the bet.
-   - **TUCEW:** The game deals the initial cards to the player and the dealer.
-
-**UC2: Make Move**
-   - **High-level Use Case:** This use case involves the player making a move during their turn in a round of Blackjack.
-   - **TUCBW:** The player evaluates their hand and decides whether to hit, stand, double down, or split.
-   - **TUCEW:** The game executes the player's chosen action and proceeds accordingly.
-
-## Expanded Use Case for UC1: Place Bet
 
 | Use Case Name | Place Bet |
 |---------------|-----------|
@@ -69,14 +44,25 @@
 |               | 3. The game deals the initial cards to the player and the dealer. |
 
 ## Usecase Diagram
+![Usecase Diagram](https://github.com/UTDClassroomOrg/assignment1-cse3354-s24-belalE/blob/80619665de7d36195c9c0a05ccfe108351a8549d/UsecaseDiagram.png)
 
-![Usecase Diagram](https://github.com/UTDClassroomOrg/assignment1-cse3354-s24-anish-siv/blob/main/UsecaseDiagram.png)
+## Requirement usecase traceability matrix table
 
-## Requirement-Use Case Traceability Matrix/Table
+| Functional Requirement | Usecase |
+| ---------------------- | ------- |
+| FR1                    | UC     |
+| FR2                    | UC     |
+| FR3                    | UC     |
+| FR4                    | UC     |
+| FR5                    | UC     |
+| FR6                    | UC    |
+| FR7                    | UC     |
+| FR8                    | UC     |
+| FR9                    | UC     |
+| FR10                    | UC     |
 
-| Requirement   | Use Case      |
-|---------------|---------------|
-| FR1: Player Progress Tracking | UC1: Place Bet |
-| FR2: Gameplay Mechanics | UC2: Make Move |
 
 ***
+
+
+
