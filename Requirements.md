@@ -20,8 +20,7 @@
 | NFR2 | Blackjack Mobile shall provide the experienced player with the same actions available in a live game at a real casino. | The basic actions of "Hit" and "Stand" should be available alongside the advanced actions of "Split" and "Double Down" to ensure enough variety of gameplay possibilities to hold the user's interest. | FR2 |
 | NFR3 | Blackjack must provide clear and informative messages to guide players during gameplay. | Attributes that make the messages clear: providing relevant context to the game state, indicating the specific action taken, using language appropriate for the target audience.| FR3| 
 | NFR4 | Blackjack Mobile shall be responsive with user actions. |  Attributes of responsiveness: Immediate feedback on touch or click events, and animations should run smoothly without lag. | FR7, FR8 |
-| NFR5 | Blackjack Mobile should be developed with modular code to ensure maintainability and ease of updates. | 
-The code should be organized using OOP in a way that updates, bug fixes, or feature additions can be made with minimal impact on existing functionality.| FR1, FR6, FR8, FR9, FR10 |
+| NFR5 | Blackjack Mobile should be developed with modular code to ensure maintainability and ease of updates. | The code should be organized using OOP in a way that updates, bug fixes, or feature additions can be made with minimal impact on existing functionality.| FR1, FR6, FR8, FR9, FR10 |
 
 ### Constraints:
 * C1. Blackjack Mobile shall follow the ruleset of the standard Blackjack game found in most casinos.
