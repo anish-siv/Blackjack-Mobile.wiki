@@ -5,7 +5,15 @@ Nouns:
 - Deck
 - Card
 - Player
-- Turn
+- Hand
+- Round
+- Payout
+- Win
+- Loss
+- Tie
+- Bet
+- Bankroll
+- Dealer
 
 Adjectives:
 
