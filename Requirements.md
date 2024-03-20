@@ -6,8 +6,8 @@
 | FR3. | Blackjack Mobile shall allow the player to access the pause menu at any time to access the tutorial and return to the main menu. | 5 |
 | FR4. | Blackjack Mobile shall present the player with possible actions only when they are available to be performed and it is their turn. | 3 |
 | FR5. | Blackjack Mobile shall present the player with basic actions in larger font size than advanced actions. | 4 |
-| FR6. |  |  |
-| FR7. |  |  |
+| FR6. | The Blackjack game must determine the compensation once the round is completed |  |
+| FR7. | The Blackjack game must offer a user interface that displays the current hand, total points, and available actions for the player. |  |
 | FR8. |  |  |
 | FR9. |  |  |
 | FR10. |  |  |
@@ -18,7 +18,7 @@
 | ----- | --- | --- | --- |
 | NFR1. | Blackjack Mobile shall have a beginner-friendly interface to provide playability to new players. | Beginner-friendly user-interface characteristics: clear instructions/tutorial that are easily accessible, hidden UI elements that only appear when their corresponding player action options can be performed, simplistic controls with basic actions emphasized over more advanced options. | FR3, FR4, FR5 |
 | NFR2 | Blackjack Mobile shall provide the experienced player with the same actions available in a live game at a real casino. | The basic actions of "Hit" and "Stand" should be available alongside the advanced actions of "Split" and "Double Down" to ensure enough variety of gameplay possibilities to hold the user's interest. | FR2 |
-| NFR3 |  | FR ... |
+| NFR3 | Blackjack must provide clear and informative messages to guide players during gameplay. | Attributes that make the messages clear: providing relevant context to the game state, indicating the specific action taken, using language appropriate for the target audience.| FR3| 
 | NFR4 |  | FR ... |
 | NFR5 |  | FR ... |
 
