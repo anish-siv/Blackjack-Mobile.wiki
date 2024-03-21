@@ -59,7 +59,13 @@ Verb Noun Phrases:
 
 Aggregation/Composition Phrases:
 
-- 
+- Number of wins (data-field)
+- Player's hands (Composition)
+- Dealer's deck (Composition)
+- Dealer's hand (Composition)
+- round information (data-field)
+- Cards of the deck (aggregation)
+- Cards of the hand (aggregation)
 
 ### Classification:
 
