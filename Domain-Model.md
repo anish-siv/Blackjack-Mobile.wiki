@@ -11,6 +11,7 @@ Nouns:
 - Tutorial
 - Main Menu
 - Actions
+- Compensation
 - Round
 - Payout
 - Win
@@ -37,7 +38,6 @@ Verb Noun Phrases:
 
 - Shuffle the deck
 - Deal a card
-- Allow the player
 - Receive a card
 - End their turn
 - Play two hands
@@ -46,9 +46,10 @@ Verb Noun Phrases:
 - Access the tutorial
 - Return to the main menu
 - Present the player
-- Determine the compensation
+- Determine compensation
+- Round is completed
 - Display the current hand
-- Enforce the rules
+- Enforce rules
 - Limit the player
 - Hit on a hand
 - Place a bet
