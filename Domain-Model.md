@@ -87,7 +87,8 @@ Class:
 
 Aggregation/Composition:
 
-- 
+-  Money won
+-  Money on the line
 
 Verbs:
 
@@ -137,4 +138,4 @@ Association:
 
 ## Blackjack Mobile Domain Model
 
-ADD MODEL HERE
+![](https://github.com/UTDClassroomOrg/courseproject-cse3354-s24-cse3354-s24_group04/blob/main/HW1%20Domain%20Model.jpeg?raw=true)
