@@ -65,11 +65,19 @@ Aggregation/Composition Phrases:
 
 Data-Field:
 
-- 
+- Value
+- Bet
+- Payout
+- Bankroll
+- Dealer
 
 Class:
 
-- 
+- Deck
+- Card
+- Player
+- Hand
+- Dealer
 
 Aggregation/Composition:
 
@@ -77,7 +85,28 @@ Aggregation/Composition:
 
 Verbs:
 
-- 
+- Simulate
+- Shuffle
+- Deal
+- Allow
+- Hit
+- Stand
+- Split
+- Double Down
+- Allow
+- Access
+- Pause
+- Return
+- Perform
+- Present
+- Determine
+- Offer
+- Display
+- Enforce
+- Limit
+- Place
+- Adjust
+- Play
 
 Noun Phrases:
 
