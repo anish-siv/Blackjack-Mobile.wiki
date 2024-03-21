@@ -110,11 +110,24 @@ Verbs:
 
 Noun Phrases:
 
-- 
+- Shuffled deck
+- Pause menu
+- Simultaneous hands
 
 Association:
 
-- 
+- Dealer deals a card
+- Player hits/stands/splits/doubles down
+- Player takes their turn
+- Player accesses pause/main menu
+- Player places a bet
+- Blackjack Mobile simulates a shuffled deck
+- Blackjack Mobile presents the player with possible actions
+- Blackjack Mobile determines the compensation
+- Blackjack Mobile displays the current hand, total points, and available actions
+- Blackjack Mobile enforces the rules that limit player actions based on hand values
+- Blackjack Mobile adjusts payouts
+- Blackjack Mobile support the ability to play multiple rounds with a persistent bankroll
 
 ## Blackjack Mobile Domain Model
 
