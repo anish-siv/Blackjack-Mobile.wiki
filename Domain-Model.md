@@ -4,8 +4,13 @@ Nouns:
 
 - Deck
 - Card
+- Value
 - Player
 - Hand
+- Pause Menu
+- Tutorial
+- Main Menu
+- Actions
 - Round
 - Payout
 - Win
@@ -17,7 +22,12 @@ Nouns:
 
 Adjectives:
 
-- 
+- Available
+- Possible
+- Larger
+- Total
+- Current
+- Persistent
 
 Verb Noun Phrases:
 
